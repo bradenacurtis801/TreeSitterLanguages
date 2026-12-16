@@ -36,7 +36,7 @@ final class RunestoneLanguageSupportTests: XCTestCase {
             ("latex", .latex),
             ("lua", .lua),
             ("markdownInline", .markdownInline),
-            ("markdown", .markdown),
+            ("markdown", .markdown), ("Mermaid", .mermaid),
             ("nix", .nix),
             ("ocaml", .ocaml),
             ("objectiveC", .objectiveC),

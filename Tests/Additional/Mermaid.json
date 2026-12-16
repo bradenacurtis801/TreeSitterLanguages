@@ -1,0 +1,130 @@
+{
+  "title": "Mermaid",
+  "member": "mermaid",
+  "symbol": "tree_sitter_mermaid",
+  "repo": "https://github.com/monaqa/tree-sitter-mermaid",
+  "revision": "90ae195b31933ceb9d079abfa8a3ad0a36fee4cc",
+  "license": "MIT",
+  "licenses": [
+    "Licenses/Mermaid.txt"
+  ],
+  "query_provenance": [
+    {
+      "repo": "https://github.com/monaqa/tree-sitter-mermaid",
+      "revision": "90ae195b31933ceb9d079abfa8a3ad0a36fee4cc",
+      "path": "queries/highlights.scm"
+    }
+  ],
+  "query_adaptations": [
+    "Capture vertex, edge and message text as string.",
+    "Capture the keywords, class names and style text of the rules added in Grammars/Mermaid."
+  ],
+  "source": "flowchart LR\n%% note\n  A[Start] -->|yes| B{Done}\n",
+  "expected": [
+    [
+      "keyword",
+      "flowchart"
+    ],
+    [
+      "constant",
+      "LR"
+    ],
+    [
+      "comment",
+      "%% note\n"
+    ],
+    [
+      "field",
+      "A"
+    ],
+    [
+      "string",
+      "Start"
+    ],
+    [
+      "operator",
+      "-->"
+    ],
+    [
+      "string",
+      "yes"
+    ]
+  ],
+  "forbidden": [],
+  "grammar_adaptations": [
+    "Grammars/Mermaid/grammar.js, parser regenerated with tree-sitter CLI 0.22.6."
+  ],
+  "additional_cases": [
+    {
+      "source": "graph TD;\n  A[sign-in] -->|not yet, retry| B:::big;\n  classDef big fill:#f00;\n  class A,B big\n  style A stroke:#333\n  linkStyle 0 stroke:#333\n",
+      "expected": [
+        [
+          "keyword",
+          "graph"
+        ],
+        [
+          "string",
+          "sign-in"
+        ],
+        [
+          "string",
+          "not yet, retry"
+        ],
+        [
+          "keyword",
+          "classDef "
+        ],
+        [
+          "keyword",
+          "class "
+        ],
+        [
+          "keyword",
+          "style "
+        ],
+        [
+          "keyword",
+          "linkStyle "
+        ],
+        [
+          "type",
+          "big"
+        ],
+        [
+          "string",
+          "fill:#f00"
+        ],
+        [
+          "punctuation.delimiter",
+          ":::"
+        ]
+      ]
+    },
+    {
+      "source": "sequenceDiagram\n  alt ok\n    A->>B: yes\n  else the server is down\n    A->>B: no\n  end\n",
+      "expected": [
+        [
+          "keyword",
+          "else"
+        ],
+        [
+          "string",
+          " the server is down"
+        ]
+      ]
+    },
+    {
+      "source": "flowchart TD\n  classA --> styles\n",
+      "expected": [
+        [
+          "field",
+          "classA"
+        ],
+        [
+          "field",
+          "styles"
+        ]
+      ]
+    }
+  ]
+}

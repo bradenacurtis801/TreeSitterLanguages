@@ -40,6 +40,7 @@ redistributing parsers or queries; query licenses can differ from parser license
 | [Lua](Tests/Updates/Lua.json) | [tree-sitter-grammars/tree-sitter-lua@10fe0054734e](https://github.com/tree-sitter-grammars/tree-sitter-lua/tree/10fe0054734eec83049514ea2e718b2a56acd0c9) | MIT |
 | [Markdown](Tests/Updates/Markdown.json) | [tree-sitter-grammars/tree-sitter-markdown@41ff24a6c775](https://github.com/tree-sitter-grammars/tree-sitter-markdown/tree/41ff24a6c775492c543b09228aeb98d1cd2b3a0f) | MIT |
 | [MarkdownInline](Tests/Updates/MarkdownInline.json) | [tree-sitter-grammars/tree-sitter-markdown@41ff24a6c775](https://github.com/tree-sitter-grammars/tree-sitter-markdown/tree/41ff24a6c775492c543b09228aeb98d1cd2b3a0f) | MIT |
+| [Mermaid](Tests/Additional/Mermaid.json) | [monaqa/tree-sitter-mermaid@90ae195b3193](https://github.com/monaqa/tree-sitter-mermaid/tree/90ae195b31933ceb9d079abfa8a3ad0a36fee4cc) | MIT, grammar changed in [`Grammars/Mermaid`](Grammars/Mermaid/grammar.js) |
 | [Nix](Tests/Requested/Nix.json) | [nix-community/tree-sitter-nix@bae4c4fb39a4](https://github.com/nix-community/tree-sitter-nix/tree/bae4c4fb39a4cc87a838817c5e2da7effac75183) | MIT |
 | [ObjectiveC](Tests/Additional/ObjectiveC.json) | [tree-sitter-grammars/tree-sitter-objc@181a81b8f23a](https://github.com/tree-sitter-grammars/tree-sitter-objc/tree/181a81b8f23a2d593e7ab4259981f50122909fda) | MIT |
 | [OCaml](Tests/Updates/OCaml.json) | [tree-sitter/tree-sitter-ocaml@3b2e14e0697d](https://github.com/tree-sitter/tree-sitter-ocaml/tree/3b2e14e0697d405c9aa0beddfa09b71f45abc504) | MIT |

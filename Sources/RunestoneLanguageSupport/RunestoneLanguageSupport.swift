@@ -28,6 +28,7 @@
 @_exported import TreeSitterLuaRunestone
 @_exported import TreeSitterMarkdownInlineRunestone
 @_exported import TreeSitterMarkdownRunestone
+@_exported import TreeSitterMermaidRunestone
 @_exported import TreeSitterNixRunestone
 @_exported import TreeSitterOCamlRunestone
 @_exported import TreeSitterObjectiveCRunestone

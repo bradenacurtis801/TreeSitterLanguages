@@ -117,6 +117,9 @@ let package = Package(
         .library(name: "TreeSitterMarkdownInline", targets: ["TreeSitterMarkdownInline"]),
         .library(name: "TreeSitterMarkdownInlineQueries", targets: ["TreeSitterMarkdownInlineQueries"]),
         .library(name: "TreeSitterMarkdownInlineRunestone", targets: ["TreeSitterMarkdownInlineRunestone"]),
+        .library(name: "TreeSitterMermaid", targets: ["TreeSitterMermaid"]),
+        .library(name: "TreeSitterMermaidQueries", targets: ["TreeSitterMermaidQueries"]),
+        .library(name: "TreeSitterMermaidRunestone", targets: ["TreeSitterMermaidRunestone"]),
         .library(name: "TreeSitterNix", targets: ["TreeSitterNix"]),
         .library(name: "TreeSitterNixQueries", targets: ["TreeSitterNixQueries"]),
         .library(name: "TreeSitterNixRunestone", targets: ["TreeSitterNixRunestone"]),
@@ -211,6 +214,7 @@ let package = Package(
                 "TreeSitterMakeRunestone",
                 "TreeSitterMarkdownInlineRunestone",
                 "TreeSitterMarkdownRunestone",
+                "TreeSitterMermaidRunestone",
                 "TreeSitterNixRunestone",
                 "TreeSitterOCamlRunestone",
                 "TreeSitterObjectiveCRunestone",
@@ -273,6 +277,9 @@ let package = Package(
         .testTarget(name: "RequestedLanguageHighlightTests", dependencies: [
             "Runestone", "TreeSitterNixRunestone", "TreeSitterXMLRunestone", "TreeSitterDiffRunestone", "TreeSitterINIRunestone"
         ]),
+        .target(name: "TreeSitterMermaid", cSettings: [.headerSearchPath("src")]),
+        .target(name: "TreeSitterMermaidQueries", resources: [.copy("highlights.scm")]),
+        .target(name: "TreeSitterMermaidRunestone", dependencies: ["Runestone", "TreeSitterMermaid", "TreeSitterMermaidQueries"]),
         .target(name: "TreeSitterDockerfile", cSettings: [.headerSearchPath("src")]),
         .target(name: "TreeSitterDockerfileQueries", resources: [.copy("highlights.scm")]),
         .target(name: "TreeSitterDockerfileRunestone", dependencies: ["Runestone", "TreeSitterDockerfile", "TreeSitterDockerfileQueries"]),
